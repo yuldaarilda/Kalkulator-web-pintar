@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Cerdas - Yulda Arilda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone-mockup">
+        <div class="header">
+            <div class="project-tag">PROJECT YULDA ARILDA</div>
+            <div class="names">Kalkulator Pintar</div>
+        </div>
+
+        <div class="display-container">
+            <div id="prev-op" class="previous-operand"></div>
+            <div id="display-value" class="current-val">0</div>
+        </div>
+
+        <div class="mode-tabs">
+            <button id="tab-calc" class="tab-btn active" onclick="switchMode('calc')">Kalkulator</button>
+            <button id="tab-story" class="tab-btn" onclick="switchMode('story')">Soal Cerita</button>
+        </div>
+
+        <div id="calc-grid" class="grid-container">
+            <button class="btn btn-blue" onclick="clearMemory()">mc</button>
+            <button class="btn btn-blue" onclick="memAdd()">m+</button>
+            <button class="btn btn-blue" onclick="memSub()">m-</button>
+            <button class="btn btn-blue" onclick="memRec()">mr</button>
+
+            <button class="btn btn-blue" onclick="reset()">AC</button>
+            <button class="btn btn-blue" onclick="backspace()">←</button>
+            <button class="btn btn-blue" onclick="toggleSign()">+/-</button>
+            <button class="btn btn-blue" onclick="setOperator('/')">÷</button>
+
+            <button class="btn btn-white" onclick="press('7')">7</button>
+            <button class="btn btn-white" onclick="press('8')">8</button>
+            <button class="btn btn-white" onclick="press('9')">9</button>
+            <button class="btn btn-blue" onclick="setOperator('*')">×</button>
+
+            <button class="btn btn-white" onclick="press('4')">4</button>
+            <button class="btn btn-white" onclick="press('5')">5</button>
+            <button class="btn btn-white" onclick="press('6')">6</button>
+            <button class="btn btn-blue" onclick="setOperator('-')">-</button>
+
+            <button class="btn btn-white" onclick="press('1')">1</button>
+            <button class="btn btn-white" onclick="press('2')">2</button>
+            <button class="btn btn-white" onclick="press('3')">3</button>
+            <button class="btn btn-blue" onclick="setOperator('+')">+</button>
+
+            <button class="btn btn-blue" onclick="press('%')">%</button>
+            <button class="btn btn-white" onclick="press('0')">0</button>
+            <button class="btn btn-white" onclick="press('.')">,</button>
+            <button class="btn btn-equal" onclick="calculate()">=</button>
+        </div>
+
+        <div id="story-area" class="story-container hidden">
+            <p class="story-label">Masukkan soal cerita kamu:</p>
+            <textarea id="story-input" placeholder="Contoh: 4 ayu tambah 3 yul"></textarea>
+            <button class="process-btn" onclick="processStory()">Proses Jawaban</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
